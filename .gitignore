@@ -26,7 +26,6 @@ cookies.json
 /archive
 /static
 .claude
-.specify
 *.zip
 *.json
 *.log
